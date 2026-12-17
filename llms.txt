@@ -1,0 +1,36 @@
+# Супер Маляры
+
+> «Супер Маляры» (ООО «СУПЕР МАЛЯРЫ», Ярославль) — механизированная безвоздушная покраска, побелка, очистка и ремонт промышленных и коммерческих объектов по всей России. Более 200 крупных объектов.
+
+## Основное
+- Сайт: https://supermalers.ru
+- Телефон: +7 977 089-00-90
+- Telegram (заявки): https://t.me/supermalers1
+- Telegram-канал: https://t.me/SupermalersRU
+- VK: https://vk.com/supermalers
+- YouTube: https://www.youtube.com/@supermalers
+- Instagram: https://www.instagram.com/supermalers/
+- Дзен: https://dzen.ru/supermalers
+- Адрес: Ярославль, пр-т Ленина 61а, офис 609
+
+## Профиль и факты
+- facts.md — 18 коротких фактов о компании
+- faq.md — частые вопросы и ответы
+- README.md — обзор: услуги, цены «от», кейсы
+
+## Услуги
+- services/zachistka-vodoj.md — зачистка водой (гидроструй)
+- services/pobelka-sten-potolkov-i-ferm.md — побелка стен, потолков и ферм
+- services/pokraska-potolkov-i-inzhenernyh-kommunikaczij.md — покраска потолков и инженерных коммуникаций
+- services/remont-skladov-angarov-czehov.md — ремонт складов, ангаров, цехов
+- services/pokraska-fasadov-zaborov-sten.md — покраска фасадов, заборов, стен
+- services/pokraska-yomkostej-i-kontejnerov.md — покраска ёмкостей и контейнеров (АКЗ)
+- services/pokraska-metallokonstrukczij.md — покраска металлоконструкций
+- services/pokraska-parkingov-magazinov-i-kommercheskih-pomeshhenij.md — покраска паркингов, магазинов и коммерческих помещений
+
+## Кейсы
+- cases/pokraska-sklada-na-kpo-rt-invest.md
+- cases/pokraska-sklada-v-sterlitamake.md
+- cases/mojka-i-pokraska-sten-na-sklade-gotovoj-produkczii.md
+- cases/pobelka-i-pokraska-pomeshheniya-posle-pozhara-v-ryazani.md
+- cases/pobelka-i-pokraska-proizvodstvennogo-pomeshheniya-v-podolske.md
